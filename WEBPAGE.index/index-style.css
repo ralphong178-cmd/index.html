@@ -1,0 +1,100 @@
+*{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+            text-align: center;
+        }
+
+        body{
+            background:#e8f5e9;
+            color:#1b5e20;
+            text-align:center;
+        }
+
+        /* NAVIGATION */
+        nav{
+            background:#2e7d32;
+            padding:15px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 20px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#c8e6c9;
+        }
+
+        /* HERO SECTION */
+        .hero{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex-wrap:wrap;
+            padding:60px 20px;
+            background:linear-gradient(135deg, #a5d6a7, #66bb6a);
+        }
+
+        .hero-text{
+            max-width:500px;
+            margin:20px;
+        }
+
+        .hero-text h1{
+            font-size:45px;
+            margin-bottom:15px;
+        }
+
+        .hero-text p{
+            font-size:18px;
+            line-height:1.6;
+        }
+
+        .hero img{
+            width:280px;
+            border-radius:20px;
+            margin:20px;
+            box-shadow:0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        /* BUTTON */
+        .btn{
+            display:inline-block;
+            margin-top:20px;
+            padding:10px 20px;
+            background:#1b5e20;
+            color:white;
+            text-decoration:none;
+            border-radius:25px;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#388e3c;
+        }
+
+        /* FOOTER */
+        footer{
+            text-align:center;
+            padding:15px;
+            background:#2e7d32;
+            color:white;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width:768px){
+            .hero{
+                flex-direction:column;
+                text-align:center;
+            }
+
+            .hero-text h1{
+                font-size:32px;
+            }
+        }
